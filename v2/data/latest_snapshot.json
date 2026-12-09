@@ -1,28 +1,29 @@
 {
   "schema_version": 2,
   "collector_version": "2.11",
-  "run_id": "20261207T020902Z",
-  "started_at": "2026-12-07T02:09:02+00:00",
-  "finished_at": "2026-12-07T02:18:34+00:00",
+  "run_id": "20261209T051147Z",
+  "started_at": "2026-12-09T05:11:47+00:00",
+  "finished_at": "2026-12-09T05:22:35+00:00",
   "company_filter": "",
   "company_count": 27,
   "source_count": 42,
-  "candidate_count": 191,
+  "candidate_count": 196,
   "candidate_count_by_company": {
-    "ASM Korea": 55,
-    "ASML Korea": 3,
+    "ASM Korea": 56,
+    "ASML Korea": 1,
     "ETRI": 19,
     "Hanwha Systems": 6,
-    "Hyundai Mobis": 27,
+    "Hyundai Mobis": 24,
     "KBSI": 10,
     "KETI": 16,
     "KIMS": 15,
-    "KIST": 3,
+    "KIST": 5,
+    "KLA Korea": 9,
     "KRISS": 24,
     "LX Semicon": 3,
-    "Lam Research Korea": 3,
+    "Lam Research Korea": 2,
     "Magnachip": 1,
-    "SK hynix": 3,
+    "SK hynix": 2,
     "Tokyo Electron Korea": 3
   },
   "candidates": [
@@ -165,20 +166,6 @@
       "parser": "greenhouse-api",
       "confidence": 0.99,
       "raw_hash": "c1a96ee91b4626bc"
-    },
-    {
-      "company": "ASM Korea",
-      "source_type": "공식-글로벌",
-      "source_url": "https://www.asm.com/open-vacancies",
-      "source_priority": 1,
-      "job_key": "ASM Korea|4877071101",
-      "job_id": "4877071101",
-      "title": "Lead II, Service operations",
-      "location_signal": "South Korea > Hwaseong",
-      "detail_url": "https://www.asm.com/open-vacancies?gh_jid=4877071101",
-      "parser": "greenhouse-api",
-      "confidence": 0.99,
-      "raw_hash": "73163f05449cc789"
     },
     {
       "company": "ASM Korea",
@@ -619,6 +606,20 @@
       "source_type": "공식-글로벌",
       "source_url": "https://www.asm.com/open-vacancies",
       "source_priority": 1,
+      "job_key": "ASM Korea|5019743101",
+      "job_id": "5019743101",
+      "title": "(Senior)Engineer I, Software Engineering(DevOps)",
+      "location_signal": "South Korea > Hwaseong",
+      "detail_url": "https://www.asm.com/open-vacancies?gh_jid=5019743101",
+      "parser": "greenhouse-api",
+      "confidence": 0.99,
+      "raw_hash": "ab37042c2558be05"
+    },
+    {
+      "company": "ASM Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://www.asm.com/open-vacancies",
+      "source_priority": 1,
       "job_key": "ASM Korea|5019972101",
       "job_id": "5019972101",
       "title": "Senior Engineer I, Software Engineering(Cluster Tool Controller)",
@@ -745,6 +746,20 @@
       "source_type": "공식-글로벌",
       "source_url": "https://www.asm.com/open-vacancies",
       "source_priority": 1,
+      "job_key": "ASM Korea|5040807101",
+      "job_id": "5040807101",
+      "title": "Senior Specialist II, Logistics",
+      "location_signal": "South Korea > Hwaseong",
+      "detail_url": "https://www.asm.com/open-vacancies?gh_jid=5040807101",
+      "parser": "greenhouse-api",
+      "confidence": 0.99,
+      "raw_hash": "6c6f690b45a3816f"
+    },
+    {
+      "company": "ASM Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://www.asm.com/open-vacancies",
+      "source_priority": 1,
       "job_key": "ASM Korea|5041521101",
       "job_id": "5041521101",
       "title": "Engineer I, Field Service(New graduates)",
@@ -801,42 +816,14 @@
       "source_type": "공식-글로벌",
       "source_url": "https://www.asml.com/en/careers/find-your-job",
       "source_priority": 2,
-      "job_key": "ASML Korea|J-00353425",
-      "job_id": "J-00353425",
-      "title": "New [CYMER Korea] Manufacturing Quality Engineer Pyeong-Taek, Korea Quality",
+      "job_key": "ASML Korea|J-00360100",
+      "job_id": "J-00360100",
+      "title": "New Finance Operations Accountant Hwasung, Korea Management Support",
       "location_signal": "korea",
-      "detail_url": "https://www.asml.com/en/careers/find-your-job/cymer-korea-manufacturing-quality-engineer-j00353425",
-      "parser": "playwright",
-      "confidence": 0.98,
-      "raw_hash": "8a2b45a209e57f6b"
-    },
-    {
-      "company": "ASML Korea",
-      "source_type": "공식-글로벌",
-      "source_url": "https://www.asml.com/en/careers/find-your-job",
-      "source_priority": 2,
-      "job_key": "ASML Korea|J-00357441",
-      "job_id": "J-00357441",
-      "title": "New CS Material Quality Engineer Icheon, Korea Quality",
-      "location_signal": "korea",
-      "detail_url": "https://www.asml.com/en/careers/find-your-job/cs-material-quality-engineer-j00357441",
-      "parser": "playwright",
-      "confidence": 0.98,
-      "raw_hash": "312867b3c702c502"
-    },
-    {
-      "company": "ASML Korea",
-      "source_type": "공식-글로벌",
-      "source_url": "https://www.asml.com/en/careers/find-your-job",
-      "source_priority": 2,
-      "job_key": "ASML Korea|J-00358338",
-      "job_id": "J-00358338",
-      "title": "New KR/JP Operation Hwasung, Korea Human Resources",
-      "location_signal": "korea",
-      "detail_url": "https://www.asml.com/en/careers/find-your-job/krjp-operation-j00358338",
+      "detail_url": "https://www.asml.com/en/careers/find-your-job/finance-operations-accountant-j00360100",
       "parser": "playwright",
       "confidence": 0.91,
-      "raw_hash": "8435bfa959209e9b"
+      "raw_hash": "638e3df0fe040fc8"
     },
     {
       "company": "ETRI",
@@ -1106,31 +1093,31 @@
     },
     {
       "company": "Hanwha Systems",
-      "source_type": "보조-Saramin",
-      "source_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=UGh5Q0R6M1piV1kzcUJRQXgwUmx2dz09",
-      "source_priority": 3,
-      "job_key": "Hanwha Systems|12700009c52c6730",
+      "source_type": "보조-JobKorea",
+      "source_url": "https://www.jobkorea.co.kr/company/1689805/Recruit",
+      "source_priority": 4,
+      "job_key": "Hanwha Systems|0fe9dfe6e0b707e0",
       "job_id": "",
-      "title": "홈페이지 지원",
-      "location_signal": "서울",
-      "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55626656&view_type=list",
+      "title": "한화시스템 해외지역(중동) 방공레이다 FSR(기술지원) 경력사원 채용 new 경력 아시아·중동 초대졸↑ D-11 필드엔지니어",
+      "location_signal": "korea",
+      "detail_url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50508933?Oem_Code=C1&sc=225",
       "parser": "requests",
-      "confidence": 0.68,
-      "raw_hash": "70c2563b6aedd3b4"
+      "confidence": 0.76,
+      "raw_hash": "fb0690de211826af"
     },
     {
       "company": "Hanwha Systems",
       "source_type": "보조-Saramin",
       "source_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=UGh5Q0R6M1piV1kzcUJRQXgwUmx2dz09",
       "source_priority": 3,
-      "job_key": "Hanwha Systems|2e464e1d6cbdf6de",
+      "job_key": "Hanwha Systems|12700009c52c6730",
       "job_id": "",
-      "title": "한화시스템 Global HR Manager 경력채용",
-      "location_signal": "서울",
-      "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55559014&view_type=list",
+      "title": "홈페이지 지원",
+      "location_signal": "경기",
+      "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55626656&view_type=list",
       "parser": "requests",
-      "confidence": 0.76,
-      "raw_hash": "cce171530d04148c"
+      "confidence": 0.68,
+      "raw_hash": "70c2563b6aedd3b4"
     },
     {
       "company": "Hanwha Systems",
@@ -1154,25 +1141,11 @@
       "job_key": "Hanwha Systems|5f1353fdce1d38bb",
       "job_id": "",
       "title": "홈페이지 지원",
-      "location_signal": "서울",
+      "location_signal": "경기",
       "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55626589&view_type=list",
       "parser": "requests",
       "confidence": 0.68,
       "raw_hash": "b110faac884d4f55"
-    },
-    {
-      "company": "Hanwha Systems",
-      "source_type": "보조-Saramin",
-      "source_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=UGh5Q0R6M1piV1kzcUJRQXgwUmx2dz09",
-      "source_priority": 3,
-      "job_key": "Hanwha Systems|6fd1420dbed8ee20",
-      "job_id": "",
-      "title": "한화시스템 Recruiter 경력채용",
-      "location_signal": "서울",
-      "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55558987&view_type=list",
-      "parser": "requests",
-      "confidence": 0.76,
-      "raw_hash": "9ce72e846f90d052"
     },
     {
       "company": "Hanwha Systems",
@@ -1189,18 +1162,18 @@
       "raw_hash": "f979089a7964aa47"
     },
     {
-      "company": "Hyundai Mobis",
-      "source_type": "공식-채용",
-      "source_url": "https://careers.mobis.com/jobs",
-      "source_priority": 1,
-      "job_key": "Hyundai Mobis|4218",
-      "job_id": "4218",
-      "title": "D-Day 경력-관리직 [생산개발담당] 26년 11월 관리직 경력채용 (Chief of Production Development, senior-admin.) 생산기술_제어 생산개발담당 생산 생산기술 의왕연구소 2026-11-23 - 2026-12-07 15:00",
-      "location_signal": "",
-      "detail_url": "https://careers.mobis.com/jobs-view?seq=4218",
+      "company": "Hanwha Systems",
+      "source_type": "보조-Saramin",
+      "source_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=UGh5Q0R6M1piV1kzcUJRQXgwUmx2dz09",
+      "source_priority": 3,
+      "job_key": "Hanwha Systems|f8adb1c71abd08d4",
+      "job_id": "",
+      "title": "홈페이지 지원",
+      "location_signal": "경기",
+      "detail_url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55793023&view_type=list",
       "parser": "requests",
-      "confidence": 0.95,
-      "raw_hash": "365f821b5ab32e9c"
+      "confidence": 0.68,
+      "raw_hash": "e79426ed324dfea5"
     },
     {
       "company": "Hyundai Mobis",
@@ -1209,12 +1182,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4219",
       "job_id": "4219",
-      "title": "D-7 신입-연구직 [샤시안전BU] 26년 12월 연구직 신입채용 (Chassis/Safety BU, entry-res.) EPB시스템 설계 샤시안전BU HW 기구 마북연구소 2026-12-02 - 2026-12-14 11:00",
+      "title": "D-5 신입-연구직 [샤시안전BU] 26년 12월 연구직 신입채용 (Chassis/Safety BU, entry-res.) EPB시스템 설계 샤시안전BU HW 기구 마북연구소 2026-12-02 - 2026-12-14 11:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4219",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "be7ed1b530c4be73"
+      "raw_hash": "bd09b4af29a60e07"
     },
     {
       "company": "Hyundai Mobis",
@@ -1223,12 +1196,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4220",
       "job_id": "4220",
-      "title": "D-7 신입-관리직 [샤시안전BU] 26년 12월 관리직 신입채용 (Chassis/Safety BU, entry-admin.) 사업장 노무 샤시안전BU 지원 노사관계 창원공장 2026-12-02 - 2026-12-14 11:00",
+      "title": "D-5 신입-관리직 [샤시안전BU] 26년 12월 관리직 신입채용 (Chassis/Safety BU, entry-admin.) 사업장 노무 샤시안전BU 지원 노사관계 창원공장 2026-12-02 - 2026-12-14 11:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4220",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "068ee3af455cf98c"
+      "raw_hash": "506cfa3acf0b1384"
     },
     {
       "company": "Hyundai Mobis",
@@ -1237,12 +1210,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4221",
       "job_id": "4221",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 핸즈 기구설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 핸즈 기구설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4221",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "b94ce40d3652df3b"
+      "raw_hash": "44c492df94b3dede"
     },
     {
       "company": "Hyundai Mobis",
@@ -1251,12 +1224,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4222",
       "job_id": "4222",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 핸즈 시스템설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 핸즈 시스템설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4222",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "4bf25233dc75f864"
+      "raw_hash": "6fcdc515b746e6f4"
     },
     {
       "company": "Hyundai Mobis",
@@ -1265,12 +1238,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4223",
       "job_id": "4223",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 핸즈 SW설계 로보틱스사업실 SW/로직 SW아키텍쳐 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 핸즈 SW설계 로보틱스사업실 SW/로직 SW아키텍쳐 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4223",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "c664f00590d88a3f"
+      "raw_hash": "93d837eb26e58e94"
     },
     {
       "company": "Hyundai Mobis",
@@ -1279,12 +1252,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4224",
       "job_id": "4224",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 액추에이터 모터설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 액추에이터 모터설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4224",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "2d0fc3f3dce72ab1"
+      "raw_hash": "1bc781f5735cc618"
     },
     {
       "company": "Hyundai Mobis",
@@ -1293,12 +1266,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4225",
       "job_id": "4225",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 액추에이터 회로설계 로보틱스사업실 HW 회로 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 액추에이터 회로설계 로보틱스사업실 HW 회로 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4225",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "dc5eb543a7c12c2d"
+      "raw_hash": "901148d8999aef7a"
     },
     {
       "company": "Hyundai Mobis",
@@ -1307,12 +1280,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4226",
       "job_id": "4226",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 액추에이터 제어기 SW 설계 로보틱스사업실 SW/로직 SW아키텍쳐 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 연구직 경력채용 (Robotics Business Group, Senior-res.) 로봇 액추에이터 제어기 SW 설계 로보틱스사업실 SW/로직 SW아키텍쳐 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4226",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "0a6c4a29a328e616"
+      "raw_hash": "c5e82a712d57330a"
     },
     {
       "company": "Hyundai Mobis",
@@ -1321,12 +1294,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4227",
       "job_id": "4227",
-      "title": "D-8 경력-관리직 [로보틱스사업실] 26년 12월 로보틱스 관리직 경력채용 (Robotics Business Group, senior-admin.) 로봇 액추에이터 모터 생산기술 로보틱스사업실 생산 생산기술 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-관리직 [로보틱스사업실] 26년 12월 로보틱스 관리직 경력채용 (Robotics Business Group, senior-admin.) 로봇 액추에이터 모터 생산기술 로보틱스사업실 생산 생산기술 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4227",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "503dff5ece8a8165"
+      "raw_hash": "4a95b2f59030cd16"
     },
     {
       "company": "Hyundai Mobis",
@@ -1335,12 +1308,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4228",
       "job_id": "4228",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 로보틱스 넥스트 탤런트 채용 (Robotics Business Group, junior-res.) 로봇 액추에이터 기구설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 로보틱스 넥스트 탤런트 채용 (Robotics Business Group, junior-res.) 로봇 액추에이터 기구설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4228",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "ee74e8bd1b5668d9"
+      "raw_hash": "3c73a9cf941a9613"
     },
     {
       "company": "Hyundai Mobis",
@@ -1349,12 +1322,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4229",
       "job_id": "4229",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 로보틱스 넥스트 탤런트 채용 (Robotics Business Group, junior-res.) 로봇 핸즈 기구설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 로보틱스 넥스트 탤런트 채용 (Robotics Business Group, junior-res.) 로봇 핸즈 기구설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4229",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "91be679fac2e872b"
+      "raw_hash": "309765b462b78212"
     },
     {
       "company": "Hyundai Mobis",
@@ -1363,12 +1336,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4230",
       "job_id": "4230",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 로보틱스 넥스트 탤런트 채용 (Robotics Business Group, junior-res.) 로봇 액추에이터 모터설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 로보틱스 넥스트 탤런트 채용 (Robotics Business Group, junior-res.) 로봇 액추에이터 모터설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4230",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "eb89868a24362f87"
+      "raw_hash": "9fccd6133cc08030"
     },
     {
       "company": "Hyundai Mobis",
@@ -1377,12 +1350,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4231",
       "job_id": "4231",
-      "title": "D-8 경력-연구직 [로보틱스사업실] 26년 12월 로보틱스 넥스트 탤런트 채용 (Robotics Business Group, junior-res.) 로봇 액추에이터 제어기 SW설계 로보틱스사업실 SW/로직 SW아키텍쳐 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 경력-연구직 [로보틱스사업실] 26년 12월 로보틱스 넥스트 탤런트 채용 (Robotics Business Group, junior-res.) 로봇 액추에이터 제어기 SW설계 로보틱스사업실 SW/로직 SW아키텍쳐 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4231",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "ea8aa4e815dec974"
+      "raw_hash": "0102aba10a6274a2"
     },
     {
       "company": "Hyundai Mobis",
@@ -1391,12 +1364,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4233",
       "job_id": "4233",
-      "title": "D-8 신입-연구직 [로보틱스사업실] 26년 12월 로보틱스 연구직 신입채용 (Robotics Business Group, entry-res.) 로보틱스 모터설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 신입-연구직 [로보틱스사업실] 26년 12월 로보틱스 연구직 신입채용 (Robotics Business Group, entry-res.) 로보틱스 모터설계 로보틱스사업실 HW 기구 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4233",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "911a6684f651f3a5"
+      "raw_hash": "7bda3d2648b0a33e"
     },
     {
       "company": "Hyundai Mobis",
@@ -1405,12 +1378,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4234",
       "job_id": "4234",
-      "title": "D-8 신입-연구직 [로보틱스사업실] 26년 12월 로보틱스 연구직 신입채용 (Robotics Business Group, entry-res.) 로보틱스 회로설계 로보틱스사업실 HW 회로 의왕연구소 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 신입-연구직 [로보틱스사업실] 26년 12월 로보틱스 연구직 신입채용 (Robotics Business Group, entry-res.) 로보틱스 회로설계 로보틱스사업실 HW 회로 의왕연구소 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4234",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "e2454e35ba926adc"
+      "raw_hash": "f979d7f69e437a17"
     },
     {
       "company": "Hyundai Mobis",
@@ -1419,12 +1392,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4235",
       "job_id": "4235",
-      "title": "D-7 경력-연구직 [FTCI] 26년 12월 연구직 경력채용 (Future Technology Convergence Institute, senior-res.) 동역학해석 FTCI 공통R&D 해석 마북연구소 2026-12-01 - 2026-12-14 11:00",
+      "title": "D-5 경력-연구직 [FTCI] 26년 12월 연구직 경력채용 (Future Technology Convergence Institute, senior-res.) 동역학해석 FTCI 공통R&D 해석 마북연구소 2026-12-01 - 2026-12-14 11:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4235",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "6dc07263e012036c"
+      "raw_hash": "47a724f6d06f728b"
     },
     {
       "company": "Hyundai Mobis",
@@ -1433,12 +1406,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4236",
       "job_id": "4236",
-      "title": "D-8 신입-관리직 [로보틱스사업실] 26년 12월 로보틱스 관리직 신입채용 (Robotics Business Group, entry-admin.) 로보틱스 생산관리 로보틱스사업실 생산 생산관리 역삼본사 2026-12-01 - 2026-12-15 10:00",
+      "title": "D-6 신입-관리직 [로보틱스사업실] 26년 12월 로보틱스 관리직 신입채용 (Robotics Business Group, entry-admin.) 로보틱스 생산관리 로보틱스사업실 생산 생산관리 역삼본사 2026-12-01 - 2026-12-15 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4236",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "ad4404942d2df428"
+      "raw_hash": "060e7d500bd853bf"
     },
     {
       "company": "Hyundai Mobis",
@@ -1447,12 +1420,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4240",
       "job_id": "4240",
-      "title": "D-4 신입-관리직 [서비스부품BU] 26년 12월 관리직 신입채용 (Service Parts BU, entry-admin.) 인사/총무운영 및 노무 (울산북구) 서비스부품BU 지원 물류센터 2026-12-01 - 2026-12-11 10:00",
+      "title": "D-2 신입-관리직 [서비스부품BU] 26년 12월 관리직 신입채용 (Service Parts BU, entry-admin.) 인사/총무운영 및 노무 (울산북구) 서비스부품BU 지원 물류센터 2026-12-01 - 2026-12-11 10:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4240",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "0e3d8851bb1e7109"
+      "raw_hash": "8d3cb1e6b47914af"
     },
     {
       "company": "Hyundai Mobis",
@@ -1461,12 +1434,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4241",
       "job_id": "4241",
-      "title": "D-9 경력-연구직 [반도체사업담당] 26년 12월 연구직 경력채용 (Chief of Semiconductor Business, senior-res.) Mixed-IC 디지털 설계 반도체사업담당 HW 회로 강남연구소 2026-12-04 - 2026-12-16 11:00",
+      "title": "D-7 경력-연구직 [반도체사업담당] 26년 12월 연구직 경력채용 (Chief of Semiconductor Business, senior-res.) Mixed-IC 디지털 설계 반도체사업담당 HW 회로 강남연구소 2026-12-04 - 2026-12-16 11:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4241",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "a44a67556c11ecd7"
+      "raw_hash": "6e749fa38a8f8917"
     },
     {
       "company": "Hyundai Mobis",
@@ -1475,12 +1448,12 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4242",
       "job_id": "4242",
-      "title": "D-9 경력-연구직 [반도체사업담당] 26년 12월 연구직 경력채용 (Chief of Semiconductor Business, senior-res.) 전력반도체 개발 반도체사업담당 HW 회로 강남연구소 2026-12-04 - 2026-12-16 11:00",
+      "title": "D-7 경력-연구직 [반도체사업담당] 26년 12월 연구직 경력채용 (Chief of Semiconductor Business, senior-res.) 전력반도체 개발 반도체사업담당 HW 회로 강남연구소 2026-12-04 - 2026-12-16 11:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4242",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "7c7e496a8e3f5b25"
+      "raw_hash": "358d8bb50d612955"
     },
     {
       "company": "Hyundai Mobis",
@@ -1489,82 +1462,54 @@
       "source_priority": 1,
       "job_key": "Hyundai Mobis|4243",
       "job_id": "4243",
-      "title": "D-9 경력-연구직 [반도체사업담당] 26년 12월 연구직 경력채용 (Chief of Semiconductor Business, senior-res.) 전력반도체 테스트 및 Verification 반도체사업담당 HW 회로 강남연구소 2026-12-04 - 2026-12-16 11:00",
+      "title": "D-7 경력-연구직 [반도체사업담당] 26년 12월 연구직 경력채용 (Chief of Semiconductor Business, senior-res.) 전력반도체 테스트 및 Verification 반도체사업담당 HW 회로 강남연구소 2026-12-04 - 2026-12-16 11:00",
       "location_signal": "",
       "detail_url": "https://careers.mobis.com/jobs-view?seq=4243",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "c231ae9d1128353b"
+      "raw_hash": "8c43e9a8cbdc3a16"
     },
     {
       "company": "Hyundai Mobis",
       "source_type": "공식-채용",
       "source_url": "https://careers.mobis.com/jobs",
       "source_priority": 1,
-      "job_key": "Hyundai Mobis|4244",
-      "job_id": "4244",
-      "title": "D-1 신입-관리직 [서비스부품BU] '26년 12월 관리직 신입채용 (시설관리/영업관리/AS물류) (Service Parts BU, entry-field) 소방/안전관리 (경기 포천) 서비스부품BU 지원 안전/보건 부품사업소 2026-12-03 - 2026-12-08 10:00",
-      "location_signal": "경기",
-      "detail_url": "https://careers.mobis.com/jobs-view?seq=4244",
-      "parser": "requests",
-      "confidence": 0.99,
-      "raw_hash": "4246918560c66416"
-    },
-    {
-      "company": "Hyundai Mobis",
-      "source_type": "공식-채용",
-      "source_url": "https://careers.mobis.com/jobs",
-      "source_priority": 1,
-      "job_key": "Hyundai Mobis|4245",
-      "job_id": "4245",
-      "title": "D-1 신입-관리직 [서비스부품BU] '26년 12월 관리직 신입채용 (시설관리/영업관리/AS물류) (Service Parts BU, entry-field) 소방/안전관리 (경남 양산) 서비스부품BU 지원 안전/보건 부품사업소 2026-12-03 - 2026-12-08 10:00",
+      "job_key": "Hyundai Mobis|4254",
+      "job_id": "4254",
+      "title": "D-12 신입-관리직 [경영지원담당] 26년 12월 관리직 신입채용 (Chief of Management Support, entry-admin.) 신/증축 사업 및 시설공사 관리 경영지원담당 지원 총무 역삼본사 2026-12-07 - 2026-12-21 13:00",
       "location_signal": "",
-      "detail_url": "https://careers.mobis.com/jobs-view?seq=4245",
+      "detail_url": "https://careers.mobis.com/jobs-view?seq=4254",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "95b136b285cb3a5d"
+      "raw_hash": "32a2dbc81516d59a"
     },
     {
       "company": "Hyundai Mobis",
       "source_type": "공식-채용",
       "source_url": "https://careers.mobis.com/jobs",
       "source_priority": 1,
-      "job_key": "Hyundai Mobis|4246",
-      "job_id": "4246",
-      "title": "D-1 신입-관리직 [서비스부품BU] '26년 12월 관리직 신입채용 (시설관리/영업관리/AS물류) (Service Parts BU, entry-field) 물류지원 (울산 북구) 서비스부품BU 물류 AS물류 물류센터 2026-12-03 - 2026-12-08 10:00",
+      "job_key": "Hyundai Mobis|4257",
+      "job_id": "4257",
+      "title": "D-12 경력-관리직 [경영지원담당] 26년 12월 관리직 경력채용 (Chief of Management Support, senior-admin.) 신/증축 사업 및 시설공사 관리 경영지원담당 지원 총무 역삼본사 2026-12-07 - 2026-12-21 13:00",
       "location_signal": "",
-      "detail_url": "https://careers.mobis.com/jobs-view?seq=4246",
+      "detail_url": "https://careers.mobis.com/jobs-view?seq=4257",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "522ce8f183a0dd19"
+      "raw_hash": "0868e8752a49605f"
     },
     {
       "company": "Hyundai Mobis",
       "source_type": "공식-채용",
       "source_url": "https://careers.mobis.com/jobs",
       "source_priority": 1,
-      "job_key": "Hyundai Mobis|4247",
-      "job_id": "4247",
-      "title": "D-1 신입-관리직 [서비스부품BU] '26년 12월 관리직 신입채용 (시설관리/영업관리/AS물류) (Service Parts BU, entry-field) 상권 및 대리점 관리 (경남 진주) 서비스부품BU 영업/마케팅 AS영업/마케팅 부품사업소 2026-12-03 - 2026-12-08 10:00",
+      "job_key": "Hyundai Mobis|4258",
+      "job_id": "4258",
+      "title": "D-12 경력-관리직 [경영지원담당] 26년 12월 관리직 경력채용 (Chief of Management Support, senior-admin.) 신/증축 사업 및 전기/기계설비 관리 경영지원담당 지원 총무 역삼본사 2026-12-07 - 2026-12-21 13:00",
       "location_signal": "",
-      "detail_url": "https://careers.mobis.com/jobs-view?seq=4247",
+      "detail_url": "https://careers.mobis.com/jobs-view?seq=4258",
       "parser": "requests",
       "confidence": 0.95,
-      "raw_hash": "d1cacde4fb269431"
-    },
-    {
-      "company": "Hyundai Mobis",
-      "source_type": "공식-채용",
-      "source_url": "https://careers.mobis.com/jobs",
-      "source_priority": 1,
-      "job_key": "Hyundai Mobis|4248",
-      "job_id": "4248",
-      "title": "D-1 신입-관리직 [서비스부품BU] '26년 12월 관리직 신입채용 (시설관리/영업관리/AS물류) (Service Parts BU, entry-field) 영업지원 (부산 연제) 서비스부품BU 영업/마케팅 AS영업/마케팅 부품팀 2026-12-03 - 2026-12-08 10:00",
-      "location_signal": "",
-      "detail_url": "https://careers.mobis.com/jobs-view?seq=4248",
-      "parser": "requests",
-      "confidence": 0.95,
-      "raw_hash": "87a71a8c4c937836"
+      "raw_hash": "523b405cdc4f5322"
     },
     {
       "company": "KBSI",
@@ -2173,6 +2118,34 @@
       "source_type": "공식-기관 채용공고",
       "source_url": "https://www.kist.re.kr/ko/notice/employment-announcement.do",
       "source_priority": 1,
+      "job_key": "KIST|463d253d61059a5b",
+      "job_id": "",
+      "title": "고효율·고안전 청정수소 저장·활용 전략연구단",
+      "location_signal": "서울",
+      "detail_url": "https://www.kist.re.kr/ko/research/account-of-love004.do",
+      "parser": "requests",
+      "confidence": 0.65,
+      "raw_hash": "33de38a20ed64989"
+    },
+    {
+      "company": "KIST",
+      "source_type": "공식-기관 채용공고",
+      "source_url": "https://www.kist.re.kr/ko/notice/employment-announcement.do",
+      "source_priority": 1,
+      "job_key": "KIST|4ae575381d760f28",
+      "job_id": "",
+      "title": "연구원",
+      "location_signal": "서울",
+      "detail_url": "https://www.kist.re.kr/ko/research/account-of-love007.do",
+      "parser": "requests",
+      "confidence": 0.65,
+      "raw_hash": "57bae851009d70cf"
+    },
+    {
+      "company": "KIST",
+      "source_type": "공식-기관 채용공고",
+      "source_url": "https://www.kist.re.kr/ko/notice/employment-announcement.do",
+      "source_priority": 1,
       "job_key": "KIST|742f8898f32c6784",
       "job_id": "",
       "title": "한국과학기술연구원 연수직(박사후연구원, 석사후연구원, 연구인턴) 추천선발 안내",
@@ -2181,6 +2154,132 @@
       "parser": "requests",
       "confidence": 0.65,
       "raw_hash": "81178302fec00e02"
+    },
+    {
+      "company": "KLA Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://kla.wd1.myworkdayjobs.com/Search",
+      "source_priority": 2,
+      "job_key": "KLA Korea|2109517",
+      "job_id": "2109517",
+      "title": "Customer Engagement Applications Engineer (인재DB 등록)",
+      "location_signal": "2개 근무지",
+      "detail_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Hwaseong-si-Korea/Application-Engineer_2109517",
+      "parser": "workday-api",
+      "confidence": 0.99,
+      "raw_hash": "5bfc7a73d3f21f13"
+    },
+    {
+      "company": "KLA Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://kla.wd1.myworkdayjobs.com/Search",
+      "source_priority": 2,
+      "job_key": "KLA Korea|2639684",
+      "job_id": "2639684",
+      "title": "SKBU SFS Customer Engagement Applications Engineer",
+      "location_signal": "2개 근무지",
+      "detail_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Gumi-Korea/SKBU-SFS-Customer-Engagement-Applications-Engineer_2639684-1",
+      "parser": "workday-api",
+      "confidence": 0.99,
+      "raw_hash": "64175145c7a04511"
+    },
+    {
+      "company": "KLA Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://kla.wd1.myworkdayjobs.com/Search",
+      "source_priority": 2,
+      "job_key": "KLA Korea|2639708",
+      "job_id": "2639708",
+      "title": "SKBU PCB/ICOS Technical Engagement Manager",
+      "location_signal": "2개 근무지",
+      "detail_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Icheon-si-Gyunggi-do-Korea/SKBU-PCB-ICOS-Technical-Engagement-Manager_2639708-6",
+      "parser": "workday-api",
+      "confidence": 0.99,
+      "raw_hash": "314157f928e691de"
+    },
+    {
+      "company": "KLA Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://kla.wd1.myworkdayjobs.com/Search",
+      "source_priority": 2,
+      "job_key": "KLA Korea|2641106",
+      "job_id": "2641106",
+      "title": "SKBU Technical Engagement Manager",
+      "location_signal": "Icheon-si Gyunggi-do, Korea",
+      "detail_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Icheon-si-Gyunggi-do-Korea/Technical-Engagement-Manager_2641106-2",
+      "parser": "workday-api",
+      "confidence": 0.99,
+      "raw_hash": "25db7eb8d76ae774"
+    },
+    {
+      "company": "KLA Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://kla.wd1.myworkdayjobs.com/Search",
+      "source_priority": 2,
+      "job_key": "KLA Korea|2641906",
+      "job_id": "2641906",
+      "title": "Division Customer Engagement Applications Engineer (박사신입가능)",
+      "location_signal": "Hwaseong-si, Korea",
+      "detail_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Hwaseong-si-Korea/Division-Customer-Engagement-Applications-Engineer---_2641906-5",
+      "parser": "workday-api",
+      "confidence": 0.99,
+      "raw_hash": "ebc4656b5858d5e1"
+    },
+    {
+      "company": "KLA Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://kla.wd1.myworkdayjobs.com/Search",
+      "source_priority": 2,
+      "job_key": "KLA Korea|2642071",
+      "job_id": "2642071",
+      "title": "Division Applications Engineer",
+      "location_signal": "Cheongju-si, Korea",
+      "detail_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Cheongju-si-Korea/Division-Applications-Engineer_2642071",
+      "parser": "workday-api",
+      "confidence": 0.99,
+      "raw_hash": "e3e5f50db75b4863"
+    },
+    {
+      "company": "KLA Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://kla.wd1.myworkdayjobs.com/Search",
+      "source_priority": 2,
+      "job_key": "KLA Korea|2643077",
+      "job_id": "2643077",
+      "title": "Division Regional Development Applications Engineer",
+      "location_signal": "Hwaseong-si, Korea",
+      "detail_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Hwaseong-si-Korea/Division-Regional-Development-Applications-Engineer_2643077",
+      "parser": "workday-api",
+      "confidence": 0.99,
+      "raw_hash": "0ae27791b9bf2224"
+    },
+    {
+      "company": "KLA Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://kla.wd1.myworkdayjobs.com/Search",
+      "source_priority": 2,
+      "job_key": "KLA Korea|2643211",
+      "job_id": "2643211",
+      "title": "SKBU Customer Engagement Applications Engineer (OSAT Specialty)",
+      "location_signal": "Icheon-si Gyunggi-do, Korea",
+      "detail_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Icheon-si-Gyunggi-do-Korea/SKBU-Customer-Engagement-Applications-Engineer--OSAT-Specialty-_2643211-5",
+      "parser": "workday-api",
+      "confidence": 0.99,
+      "raw_hash": "6c9f1b14372f51b1"
+    },
+    {
+      "company": "KLA Korea",
+      "source_type": "공식-글로벌",
+      "source_url": "https://kla.wd1.myworkdayjobs.com/Search",
+      "source_priority": 2,
+      "job_key": "KLA Korea|2643212",
+      "job_id": "2643212",
+      "title": "SKBU Customer Engagement Applications Engineer (Packaging)",
+      "location_signal": "2개 근무지",
+      "detail_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/KOR-Chungcheongbuk-do-Cheongju-KLA/SKBU-Customer-Engagement-Applications-Engineer--Packaging-_2643212-5",
+      "parser": "workday-api",
+      "confidence": 0.99,
+      "raw_hash": "0188966d8d85a1ec"
     },
     {
       "company": "KRISS",
@@ -2565,42 +2664,28 @@
       "source_type": "공식-글로벌",
       "source_url": "https://careers.lamresearch.com/careers",
       "source_priority": 3,
-      "job_key": "Lam Research Korea|6864be1b09ace110",
+      "job_key": "Lam Research Korea|76d1c6ca49f8b1e3",
       "job_id": "",
-      "title": "KTC Velocity Lab Process Engineer 4 KR-Yongin-03 (3259) Posted 2 days ago",
-      "location_signal": "yongin",
-      "detail_url": "https://careers.lamresearch.com/careers/job/1099556924612",
+      "title": "Field Process Engineer (경력/Etch) KR-Icheon-02 (3213) Posted 9 months ago",
+      "location_signal": "icheon",
+      "detail_url": "https://careers.lamresearch.com/careers/job/1099552518593",
       "parser": "playwright",
       "confidence": 0.79,
-      "raw_hash": "812fe30c5616da66"
+      "raw_hash": "509e9b911917db79"
     },
     {
       "company": "Lam Research Korea",
       "source_type": "공식-글로벌",
       "source_url": "https://careers.lamresearch.com/careers",
       "source_priority": 3,
-      "job_key": "Lam Research Korea|ae8743cc30e0a30b",
+      "job_key": "Lam Research Korea|77527625e3839362",
       "job_id": "",
-      "title": "Sr. Manager, Lam Capital & Corporate Development in Korea KR-Yongin-02 (3821) Posted 16 hours ago",
-      "location_signal": "korea",
-      "detail_url": "https://careers.lamresearch.com/careers/job/1099557338870",
+      "title": "Field Process Engineer 4 (SKH Etch) KR-Icheon-02 (3213) Posted 6 months ago",
+      "location_signal": "icheon",
+      "detail_url": "https://careers.lamresearch.com/careers/job/1099553560744",
       "parser": "playwright",
-      "confidence": 0.72,
-      "raw_hash": "464048d2a8940db5"
-    },
-    {
-      "company": "Lam Research Korea",
-      "source_type": "공식-글로벌",
-      "source_url": "https://careers.lamresearch.com/careers",
-      "source_priority": 3,
-      "job_key": "Lam Research Korea|e219ac2f5ea279c6",
-      "job_id": "",
-      "title": "Business Operations Specialist KR-Yongin-02 (3821) Posted 11 hours ago",
-      "location_signal": "yongin",
-      "detail_url": "https://careers.lamresearch.com/careers/job/1099557389472",
-      "parser": "playwright",
-      "confidence": 0.72,
-      "raw_hash": "59690b05035b9f30"
+      "confidence": 0.79,
+      "raw_hash": "90e0b3a9a608bd15"
     },
     {
       "company": "Magnachip",
@@ -2643,20 +2728,6 @@
       "parser": "playwright",
       "confidence": 0.98,
       "raw_hash": "23508bee4d878f75"
-    },
-    {
-      "company": "SK hynix",
-      "source_type": "공식-SK Careers",
-      "source_url": "https://www.skcareers.com/Recruit",
-      "source_priority": 2,
-      "job_key": "SK hynix|R262558",
-      "job_id": "R262558",
-      "title": "[Nov.] Monthly hy-way(Experienced) November 24, 2026(Tue) ~ December 07, 2026(Mon) D-DAY SK hynix Tech R&D/HBM Digital Design(RTL design),HBM Digital Design(SoC Design),HBM Digital Design(검증),HBM Digital Design(Front-end),HBM Digital Design(Back-end),HBM Digital Design(Strategy),회로설계(HBM),SoC Design,High-Speed Interface,Digital IP Design,SoC Design",
-      "location_signal": "gyeonggi",
-      "detail_url": "https://www.skcareers.com/Recruit/Detail/R262558",
-      "parser": "playwright",
-      "confidence": 0.98,
-      "raw_hash": "4fa815d66c6f109c"
     },
     {
       "company": "Tokyo Electron Korea",
